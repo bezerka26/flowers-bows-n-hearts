@@ -1,0 +1,13 @@
+body {background-color: fuchsia;} 
+p {border: 4px solid fuchsia; padding: 10px; text-align: justify;}
+.site {width: 60%; margin: auto; padding: 20px;}
+.flowers {background-color: #eb8ade; padding: 10px; border-radius: 30px; margin-bottom: 20px;}
+.bows {background-color: #eb8ade; padding: 10px; border-radius: 30px; margin-bottom: 20px;}
+.hearts {background-color: #eb8ade; padding: 10px; border-radius: 30px; margin-bottom: 20px;}
+h1 {text-align: center;}
+.important {display: block;}
+.flower {width: 30px;}
+.bow {width: 30px;}
+.heart {width: 30px;}
+.site {position: relative;}
+
